@@ -64,8 +64,8 @@ python3 tools/learn.py status          # 进度报告
 ### Claude Code（插件市场）
 
 ```bash
-/plugin marketplace add https://github.com/lucasiag-cargidg/learn-anything
-/plugin install learn-anything
+/plugin marketplace add lucasiag-cargidg/learn-anything
+/plugin install learn-anything@learn-anything-marketplace
 ```
 
 ### Codex / 其他支持 SKILL.md 的 Agent
