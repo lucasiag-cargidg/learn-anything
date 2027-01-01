@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.learn-anything.json
+.DS_Store
