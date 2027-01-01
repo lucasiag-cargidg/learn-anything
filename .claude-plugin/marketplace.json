@@ -1,0 +1,11 @@
+{
+  "name": "learn-anything-marketplace",
+  "owner": { "name": "lucasiag-cargidg" },
+  "plugins": [
+    {
+      "name": "learn-anything",
+      "source": "./",
+      "description": "学会一切 · Learn Anything — 完整的教学闭环：诊断、学习地图、授课、费曼检验、间隔复习、项目验收。"
+    }
+  ]
+}
